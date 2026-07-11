@@ -4,7 +4,9 @@ Recorded on 2026-07-11 (Asia/Shanghai) before any product customization.
 
 ## Scope and environment
 
-- Checkout: `67ec555dca03a2a44ac56ff2f889e9caf3b57a63` (`docs: record upstream provenance`), whose recorded upstream base is `7b24233`.
+- Approved upstream baseline: `7b242334bfbfef02f7718bded120d431e8f307df`.
+- Final immutable provenance commit: `b40a34b428bf7fea53900e6bf9124e0296572f3d` on `codex/upstream-7b24233`.
+- This record was committed as `509d7c8cfb0d47d7b3dc1602dcd342726c729e05` after merge `a4db75d` preserved the earlier sibling provenance commit `67ec555`; both provenance commits contain documentation only and descend directly from the same approved upstream baseline.
 - Host: Darwin 27.0.0 arm64.
 - Node.js: v24.13.0.
 - npm: 11.8.0.
