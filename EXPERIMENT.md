@@ -64,7 +64,7 @@ To complete the baseline interactively, start Docker Desktop (or another compati
 
 ## Smallest evidence-gated theater slice
 
-The next phase should change only enough native AI Town behavior to run the shared scenario in `../shared/product-scenario.md`. It must not import code from the root application or the WorldX fork.
+The next phase should change only enough native AI Town behavior to run the shared scenario. In the parent `open-improv-ai` checkout, that contract is at `experiments/shared/product-scenario.md`; it is intentionally not part of this standalone fork. The experiment must not import code from the root application or the WorldX fork.
 
 1. Replace the default map data and spawn positions with one compact railway platform containing a public audience edge, a marked performance window, and fixed places for Maya, Ravi, Jun, and Coach Lin. Reuse the existing PixiJS tile-map and movement pipeline; do not add a new renderer.
 2. Replace the default character descriptions with exactly the three performer cards and coach card from the shared protocol. Keep the existing sprites and vector-memory mechanism. The coach remains silent during performance.
